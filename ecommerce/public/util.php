@@ -1,5 +1,6 @@
 <?php
-use App\Models\CategorieModel;
+
+require __DIR__ . '/../app/models/categorie.php';
 
 class Util
 {
