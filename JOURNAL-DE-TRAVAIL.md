@@ -35,7 +35,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Elinah | Miranto  | terminé | 79e4565 |
-| 1 | Table `categorie`, menu issu de la base | Miranto |  | terminé | 8b9d82f |
+| 1 | Table `categorie`, menu issu de la base | Miranto |  | terminé | f6c9e60 |
 | 2 | Table `produit`, liste des produits d'une catégorie | Elinah | | en cours | 7ff1138 |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
@@ -55,7 +55,10 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | 15/12/2026 | 15:00 | 15:20 | Elinah  | 0 | installation FlightPHP | app/* | 79e4565 | OK |
 | 15/12/2026 | 15:20 | 15:50 | Miranto | 0 | séparation layout/header/footer | 'app/views/partials/footer.php', 'app/views/partials/header.php', 'app/views/home.php' | 7c16ddf | OK |
 | 15/12/2026 | 16:00 | 16:45 | Miranto | 1 | table categorie | 'app/model/categorie.php' | 79e4565 | partiel |
-| 15/12/2026 | 16:50 | 17:00 | Elinah | 2 | table produit | 'app/model/schema.sql' | 7ff1138 | partiel |
+| 15/12/2026 | 16:50 | 17:00 | Elinah | 2 | table produit | 'app/model/schema.sql' | 7ff1138 | OK |
+| 15/12/2026 | 17:10 | 16:15 | Miranto | 1 | affichage categorie | 'app/model/categorie.php' | 59907a2 | partiel |
+| 15/12/2026 | 17:15 | 16:20 | Miranto | 1 | affichage categorie | 'app/model/categorie.php' | 88c07bb | partiel |
+| 15/12/2026 | 17:20 | 16:25 | Miranto | 1 | affichage categorie | 'app/model/categorie.php' | f6c9e60 | OK |
 
 ---
 
@@ -134,3 +137,4 @@ git shortlog -sne --all
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
 - [ ] Chaque prompt IA figure dans la section 4, avec son auteur
 - [ ] Les lignes d'exemple ont été supprimées
+
