@@ -34,9 +34,9 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Elinah | Miranto  | terminé | 79e4565|
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Elinah | Miranto  | terminé | 79e4565 |
+| 1 | Table `categorie`, menu issu de la base | Miranto |  | terminé | 8b9d82f |
+| 2 | Table `produit`, liste des produits d'une catégorie | Elinah | | en cours | 7ff1138 |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
@@ -52,9 +52,10 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+| 15/12/2026 | 15:00 | 15:20 | Elinah  | 0 | installation FlightPHP | app/* | 79e4565 | OK |
+| 15/12/2026 | 15:20 | 15:50 | Miranto | 0 | séparation layout/header/footer | 'app/views/partials/footer.php', 'app/views/partials/header.php', 'app/views/home.php' | 7c16ddf | OK |
+| 15/12/2026 | 16:00 | 16:45 | Miranto | 1 | table categorie | 'app/model/categorie.php' | 79e4565 | partiel |
+| 15/12/2026 | 16:50 | 17:00 | Elinah | 2 | table produit | 'app/model/schema.sql' | 7ff1138 | partiel |
 
 ---
 
@@ -62,58 +63,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 Tout prompt envoyé à une IA (ChatGPT, Claude, Copilot, Gemini, etc.) est consigné ici, y compris les questions courtes. Le prompt est copié **tel quel**. Si aucune IA n'a été utilisée, l'écrire clairement : « Aucune IA utilisée ».
 
-Un bloc par prompt. Copier le modèle.
-
-### Prompt n° 1
-
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
-
-**Prompt envoyé :**
-
-```text
-(coller ici le prompt complet)
-```
-
-**Réponse de l'IA (résumé en 2 à 5 lignes) :**
-
-> ...
-
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
-
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
-
-### Prompt n° 2
-
-- **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
-
-**Prompt envoyé :**
-
-```text
-```
-
-**Réponse de l'IA (résumé) :**
-
-> ...
-
-**Utilisation de la réponse :**
-
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :**
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :**
-
-*(ajouter autant de blocs que nécessaire)*
+### Aucune IA utilisée
 
 ### Récapitulatif des prompts
 
@@ -184,4 +134,3 @@ git shortlog -sne --all
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
 - [ ] Chaque prompt IA figure dans la section 4, avec son auteur
 - [ ] Les lignes d'exemple ont été supprimées
-

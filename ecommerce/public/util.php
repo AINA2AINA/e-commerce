@@ -1,5 +1,5 @@
 <?php
-use App\Models\categorie;
+use App\Models\CategorieModel;
 
 class Util
 {
