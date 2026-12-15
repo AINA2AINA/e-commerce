@@ -2,7 +2,7 @@
 
 namespace App\Models;
 
-class categorie
+class CategorieModel
 {
     public function liste_categories():array
     {
